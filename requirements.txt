@@ -1,0 +1,4 @@
+anthropic>=2.25
+sqlglot>=30.0
+streamlit>=1.50
+pandas>=2.0
